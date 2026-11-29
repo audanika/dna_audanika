@@ -5,7 +5,7 @@
       "name": "base",
       "package": "helix",
       "ecosystem": null,
-      "resolvedVersion": "1.14.0",
+      "resolvedVersion": "1.18.0",
       "via": null,
       "hash": "0x6883da335b415f9d"
     },
@@ -13,81 +13,81 @@
       "name": "dna-readme",
       "package": "dna_readme",
       "ecosystem": "pub",
-      "resolvedVersion": "0.3.1",
+      "resolvedVersion": "0.5.0",
       "via": null,
-      "hash": "0x6678ec2e509f3dd9"
+      "hash": "0xfb507a8f6df4e668"
     },
     {
       "name": "dna-guides",
       "package": "dna_guides",
       "ecosystem": "pub",
-      "resolvedVersion": "0.2.0",
+      "resolvedVersion": "0.4.0",
       "via": null,
-      "hash": "0x3bd4be7c009270a6"
+      "hash": "0xe7278eb369ec123e"
     },
     {
       "name": "dna-index",
       "package": "dna_index",
       "ecosystem": "pub",
-      "resolvedVersion": "0.2.0",
+      "resolvedVersion": "0.4.0",
       "via": null,
-      "hash": "0x1d92b0add37a1ac7"
+      "hash": "0x532ce1a52531ab4e"
     },
     {
       "name": "dna-blog",
       "package": "dna_blog",
       "ecosystem": "pub",
-      "resolvedVersion": "0.3.0",
+      "resolvedVersion": "0.6.0",
       "via": null,
-      "hash": "0x49bf0909e92d37bb"
+      "hash": "0xc345e17cd58e47f9"
     },
     {
       "name": "dna-translate",
       "package": "dna_translate",
       "ecosystem": "pub",
-      "resolvedVersion": "0.3.0",
+      "resolvedVersion": "0.6.0",
       "via": null,
-      "hash": "0xfec6f71367d12db6"
+      "hash": "0x5f5ce89a81e1d577"
     },
     {
       "name": "dna-install",
       "package": "dna_install",
       "ecosystem": "pub",
-      "resolvedVersion": "0.2.0",
+      "resolvedVersion": "0.5.0",
       "via": null,
-      "hash": "0xbe88eb4256745ee1"
+      "hash": "0x3c900ab652461666"
     },
     {
       "name": "dna-vscode",
       "package": "dna_vscode",
       "ecosystem": "pub",
-      "resolvedVersion": "0.4.0",
+      "resolvedVersion": "0.6.0",
       "via": null,
-      "hash": "0xb1b916118eb63333"
+      "hash": "0x46884c4501b1446f"
     },
     {
       "name": "dna-clean-code",
       "package": "dna_clean_code",
       "ecosystem": "pub",
-      "resolvedVersion": "0.3.0",
+      "resolvedVersion": "0.6.0",
       "via": null,
-      "hash": "0xea7897d52aebb9b6"
+      "hash": "0x4b0a9c8a68fd4549"
     },
     {
       "name": "dna-github",
       "package": "dna_github",
       "ecosystem": "pub",
-      "resolvedVersion": "0.1.1",
+      "resolvedVersion": "0.3.0",
       "via": "dna-gg",
-      "hash": "0xf541b93b3dc7995d"
+      "hash": "0x22444a547c485b79"
     },
     {
       "name": "dna-gg",
       "package": "dna_gg",
       "ecosystem": "pub",
-      "resolvedVersion": "1.1.0",
+      "resolvedVersion": "2.0.0",
       "via": null,
-      "hash": "0x8654064a14538e39"
+      "hash": "0x69460d3415cdf522"
     },
     {
       "name": "self",
@@ -100,98 +100,93 @@
   ],
   "claude": {
     "claudeMdInclude": null,
-    "claudeMdFromDna": true
+    "claudeMdFromDna": true,
+    "blockHash": "0x24c24315d2f20621"
   },
-  "baseVersion": "1.14.0",
+  "baseVersion": "1.18.0",
   "baseHash": "0x6883da335b415f9d",
+  "configHash": "0x9fb9124a142551dd",
+  "gitignoreHash": "0x365f1edc2a8bdf98",
   "instances": [
     {
       "path": ".claude/CLAUDE_dna_gg.md",
-      "hash": "0xa02925c2acb04f6c"
-    },
-    {
-      "path": ".claude/hooks/pm-prompts.json",
-      "hash": "0x988e344de6ee6200"
-    },
-    {
-      "path": ".claude/hooks/pm-prompts.mjs",
-      "hash": "0x988aed96a8073727"
-    },
-    {
-      "path": ".claude/settings.json",
-      "hash": "0x6c6b768c3e99e867"
+      "hash": "0x4bb650f323b19657"
     },
     {
       "path": ".claude/skills/blog/SKILL.md",
-      "hash": "0x0406dd0fa1bde2a1"
+      "hash": "0x32c3bc62dc17e51f"
     },
     {
       "path": ".claude/skills/code/SKILL.md",
-      "hash": "0x04500a386a134a67"
+      "hash": "0xf5156e5977a2accd"
     },
     {
       "path": ".claude/skills/gg-cleanup/SKILL.md",
-      "hash": "0x5cb74663151e486a"
+      "hash": "0x634921912309c933"
     },
     {
       "path": ".claude/skills/gg-commit/SKILL.md",
-      "hash": "0x7fbe4b075588fc4d"
+      "hash": "0x73f7b066afd0d319"
     },
     {
       "path": ".claude/skills/gg-publish/SKILL.md",
-      "hash": "0xcdef2684fcaaac5a"
+      "hash": "0x74f377eecaeed44f"
     },
     {
       "path": ".claude/skills/gg-push/SKILL.md",
-      "hash": "0x140e1b8d6cbe222e"
+      "hash": "0xe9bf8d2d00371cf3"
+    },
+    {
+      "path": ".claude/skills/gg-review-architecture/SKILL.md",
+      "hash": "0x44b8dba057c0215a"
     },
     {
       "path": ".claude/skills/gg-review/SKILL.md",
-      "hash": "0x9f7bbbe511238684"
+      "hash": "0x638bf80cb59c76b7"
     },
     {
       "path": ".claude/skills/gg-ticket/SKILL.md",
-      "hash": "0xbfbb8b9fd485f87c"
+      "hash": "0xfd3c7cc8d72c2fdf"
     },
     {
       "path": ".claude/skills/gg/SKILL.md",
-      "hash": "0x1eb3897cb31ec13b"
+      "hash": "0x99fd7df2f7156e96"
     },
     {
       "path": ".claude/skills/guide/SKILL.md",
-      "hash": "0x4cbcdca47e6105ad"
+      "hash": "0xd5011553e0ea7e17"
     },
     {
       "path": ".claude/skills/index/SKILL.md",
-      "hash": "0x64d13484813644aa"
+      "hash": "0x48f55c5b8e079de0"
     },
     {
       "path": ".claude/skills/install/SKILL.md",
-      "hash": "0x076ec2161c246d48"
+      "hash": "0x8a77113b503f435c"
     },
     {
       "path": ".claude/skills/readme/SKILL.md",
-      "hash": "0x89f5e11eaa7db772"
+      "hash": "0x2301b85bfee34ab8"
     },
     {
       "path": ".claude/skills/review-heavy/SKILL.md",
-      "hash": "0x15848a31722b3dfd"
+      "hash": "0xf65a2c46c9db3aa3"
     },
     {
       "path": ".claude/skills/review-light/SKILL.md",
-      "hash": "0x8c733b42cee14c00"
+      "hash": "0xab5a188470c930ef"
     },
     {
       "path": ".claude/skills/test/SKILL.md",
-      "hash": "0x46d82c5f692cc687"
+      "hash": "0xe2f1b09155ce68e5"
     },
     {
       "path": ".claude/skills/translate/SKILL.md",
-      "hash": "0x757442d517dd8156"
+      "hash": "0x273ac38566c6f4aa"
     },
     {
       "path": ".claude/skills/vscode/SKILL.md",
-      "hash": "0x290f2df1a04d164f"
+      "hash": "0xe4de5d770a7c3b6a"
     },
     {
       "path": ".github/workflows/quick_check.yaml",
@@ -199,11 +194,15 @@
     },
     {
       "path": ".prettierignore",
-      "hash": "0x76a83cb90bd5869d"
+      "hash": "0x98c3e74e2c7de98f"
     },
     {
       "path": ".prettierrc",
       "hash": "0xf2be2549d1b502ae"
+    },
+    {
+      "path": ".pubignore",
+      "hash": "0x56e83cc9fa01d18b"
     },
     {
       "path": ".vscode/extensions.json",
@@ -218,156 +217,444 @@
       "hash": "0xeadf5bdb5784b340"
     },
     {
-      "path": "doc/guides/blog-guide.md",
-      "hash": "0xa1c0d64e4f51eecd"
+      "path": "doc/de/guides/architecture-guide.md",
+      "hash": "0x1b85eaa61294e6c8"
     },
     {
-      "path": "doc/guides/code-guide-dart.md",
+      "path": "doc/de/guides/blog-guide.md",
+      "hash": "0x51df3092be7bc323"
+    },
+    {
+      "path": "doc/de/guides/code-guide-dart.md",
+      "hash": "0xea6ca56c4c922bc5"
+    },
+    {
+      "path": "doc/de/guides/code-guide-typescript.md",
+      "hash": "0xfb004f92024349b4"
+    },
+    {
+      "path": "doc/de/guides/code-guide.md",
+      "hash": "0x68fb2d4ec95fad0d"
+    },
+    {
+      "path": "doc/de/guides/develop-guide.md",
+      "hash": "0x747002b29159b276"
+    },
+    {
+      "path": "doc/de/guides/develop-without-ai-guide.md",
+      "hash": "0xaff89fe2737803e5"
+    },
+    {
+      "path": "doc/de/guides/dna-guides-guide.md",
+      "hash": "0x62ad3b3ec4a3750f"
+    },
+    {
+      "path": "doc/de/guides/doc-guide.md",
+      "hash": "0x54576d6863c433a3"
+    },
+    {
+      "path": "doc/de/guides/for-ai/ai-dev-guide.md",
+      "hash": "0xc45fa29baf456e82"
+    },
+    {
+      "path": "doc/de/guides/for-ai/ai-review-guide.md",
+      "hash": "0xdb45cc9aeaa652e3"
+    },
+    {
+      "path": "doc/de/guides/for-ai/review-heavy-guide.md",
+      "hash": "0x7574e36188510fef"
+    },
+    {
+      "path": "doc/de/guides/index-guide.md",
+      "hash": "0x0bb1d4c150de4bbc"
+    },
+    {
+      "path": "doc/de/guides/install-guide.md",
+      "hash": "0xd2553ea2f7125a77"
+    },
+    {
+      "path": "doc/de/guides/install-guide/install-azure-cli-guide.md",
+      "hash": "0x37057f8a593cd35a"
+    },
+    {
+      "path": "doc/de/guides/install-guide/install-azure-npm-feed-guide.md",
+      "hash": "0xfb5ec0239d12d863"
+    },
+    {
+      "path": "doc/de/guides/install-guide/install-brew-on-mac-guide.md",
+      "hash": "0x3743701354015998"
+    },
+    {
+      "path": "doc/de/guides/install-guide/install-flutter-guide.md",
+      "hash": "0xca2b8955442f074b"
+    },
+    {
+      "path": "doc/de/guides/install-guide/install-gg-guide.md",
+      "hash": "0x9d5e06677470780a"
+    },
+    {
+      "path": "doc/de/guides/install-guide/install-gg-workspace-guide.md",
+      "hash": "0x40c48c85b86c88b3"
+    },
+    {
+      "path": "doc/de/guides/install-guide/install-github-cli-guide.md",
+      "hash": "0x938e0ae95dce644a"
+    },
+    {
+      "path": "doc/de/guides/install-guide/install-node-mac-guide.md",
+      "hash": "0x9482ce5b64873833"
+    },
+    {
+      "path": "doc/de/guides/install-guide/install-node-win-guide.md",
+      "hash": "0xc3dc6f70afe779d2"
+    },
+    {
+      "path": "doc/de/guides/install-guide/install-pnpm-guide.md",
+      "hash": "0xf9a529111404f67a"
+    },
+    {
+      "path": "doc/de/guides/install-guide/install-vscode-guide.md",
+      "hash": "0xa2b76a03c8625653"
+    },
+    {
+      "path": "doc/de/guides/readme-dna-guide.md",
+      "hash": "0x3065f59cb125cca0"
+    },
+    {
+      "path": "doc/de/guides/readme-guide.md",
+      "hash": "0x4661426b1bbe02cc"
+    },
+    {
+      "path": "doc/de/guides/setup-github-guide.md",
+      "hash": "0xeec2b8d90a1fdcdc"
+    },
+    {
+      "path": "doc/de/guides/test-guide-dart.md",
+      "hash": "0xcce5846a41311d69"
+    },
+    {
+      "path": "doc/de/guides/test-guide-typescript.md",
+      "hash": "0x8c6473dd024f5ef4"
+    },
+    {
+      "path": "doc/de/guides/test-guide.md",
+      "hash": "0x530b726763423c57"
+    },
+    {
+      "path": "doc/de/guides/translate-guide.md",
+      "hash": "0x3e7a9306863b637a"
+    },
+    {
+      "path": "doc/de/guides/vscode-guide.md",
+      "hash": "0x02023635056c42ad"
+    },
+    {
+      "path": "doc/de/templates/blog-template.md",
+      "hash": "0xd8880380ac6c317f"
+    },
+    {
+      "path": "doc/de/templates/readme-dna-template.md",
+      "hash": "0xe04ba93f839d9b62"
+    },
+    {
+      "path": "doc/de/templates/readme-template.md",
+      "hash": "0xba10a702a0b1c35a"
+    },
+    {
+      "path": "doc/en/guides/architecture-guide.md",
+      "hash": "0x14a1d6cd02d8fadf"
+    },
+    {
+      "path": "doc/en/guides/blog-guide.md",
+      "hash": "0x33314a5d07a21060"
+    },
+    {
+      "path": "doc/en/guides/code-guide-dart.md",
       "hash": "0xd5b0a77bb8e6b12b"
     },
     {
-      "path": "doc/guides/code-guide-typescript.md",
+      "path": "doc/en/guides/code-guide-typescript.md",
       "hash": "0xc3849f2ed6343446"
     },
     {
-      "path": "doc/guides/code-guide.md",
-      "hash": "0xb9b76e5b91e1370e"
+      "path": "doc/en/guides/code-guide.md",
+      "hash": "0x4a555e9c9b027c4a"
     },
     {
-      "path": "doc/guides/develop-guide.md",
-      "hash": "0x98a216708902452f"
+      "path": "doc/en/guides/develop-guide.md",
+      "hash": "0x1ffef406453ef7ef"
     },
     {
-      "path": "doc/guides/develop-without-ai-guide.md",
-      "hash": "0x1f339dd57db0007c"
+      "path": "doc/en/guides/develop-without-ai-guide.md",
+      "hash": "0xf989a6197219d767"
     },
     {
-      "path": "doc/guides/dna-guides-guide.md",
-      "hash": "0x5854b95da70a9b3f"
+      "path": "doc/en/guides/dna-guides-guide.md",
+      "hash": "0xb8e7d860e7a32d6b"
     },
     {
-      "path": "doc/guides/doc-guide.md",
+      "path": "doc/en/guides/doc-guide.md",
       "hash": "0xa189a30f4a1b1ce0"
     },
     {
-      "path": "doc/guides/for-ai/ai-dev-guide.md",
-      "hash": "0x6693e485bf82dd23"
+      "path": "doc/en/guides/for-ai/ai-dev-guide.md",
+      "hash": "0xe62929f06e2ef393"
     },
     {
-      "path": "doc/guides/for-ai/ai-review-guide.md",
-      "hash": "0xb09472a6ec86c67f"
+      "path": "doc/en/guides/for-ai/ai-review-guide.md",
+      "hash": "0x5f734965108a6b08"
     },
     {
-      "path": "doc/guides/for-ai/review-heavy-guide.md",
+      "path": "doc/en/guides/for-ai/review-heavy-guide.md",
       "hash": "0x0d23f6d345a1b902"
     },
     {
-      "path": "doc/guides/index-guide.md",
-      "hash": "0xd1667b88048b5cc0"
+      "path": "doc/en/guides/index-guide.md",
+      "hash": "0x41c30fcb880a5246"
     },
     {
-      "path": "doc/guides/install-guide.md",
-      "hash": "0x40f408bd870a2774"
+      "path": "doc/en/guides/install-guide.md",
+      "hash": "0x0b5b8ce5123662ef"
     },
     {
-      "path": "doc/guides/install-guide/install-azure-cli-guide.md",
+      "path": "doc/en/guides/install-guide/install-azure-cli-guide.md",
       "hash": "0xcaa65764116e29d9"
     },
     {
-      "path": "doc/guides/install-guide/install-azure-npm-feed-guide.md",
+      "path": "doc/en/guides/install-guide/install-azure-npm-feed-guide.md",
       "hash": "0x91699e23d96f4e76"
     },
     {
-      "path": "doc/guides/install-guide/install-brew-on-mac-guide.md",
+      "path": "doc/en/guides/install-guide/install-brew-on-mac-guide.md",
       "hash": "0xe6236f6815956389"
     },
     {
-      "path": "doc/guides/install-guide/install-corepack-guide.md",
-      "hash": "0x988cd3e5c9d0a16c"
-    },
-    {
-      "path": "doc/guides/install-guide/install-flutter-guide.md",
+      "path": "doc/en/guides/install-guide/install-flutter-guide.md",
       "hash": "0xbc41b3220374abc9"
     },
     {
-      "path": "doc/guides/install-guide/install-gg-guide.md",
+      "path": "doc/en/guides/install-guide/install-gg-guide.md",
       "hash": "0x4a7fe7ad5a6816da"
     },
     {
-      "path": "doc/guides/install-guide/install-gg-workspace-guide.md",
-      "hash": "0x417781fc59018b96"
+      "path": "doc/en/guides/install-guide/install-gg-workspace-guide.md",
+      "hash": "0xe0a042e0ed1ba800"
     },
     {
-      "path": "doc/guides/install-guide/install-github-cli-guide.md",
+      "path": "doc/en/guides/install-guide/install-github-cli-guide.md",
       "hash": "0x97cfc2dec7eef3b3"
     },
     {
-      "path": "doc/guides/install-guide/install-node-mac-guide.md",
+      "path": "doc/en/guides/install-guide/install-node-mac-guide.md",
       "hash": "0xb2918b00fe7787a9"
     },
     {
-      "path": "doc/guides/install-guide/install-node-win-guide.md",
+      "path": "doc/en/guides/install-guide/install-node-win-guide.md",
       "hash": "0xfef45bfce06e7635"
     },
     {
-      "path": "doc/guides/install-guide/install-vscode-guide.md",
+      "path": "doc/en/guides/install-guide/install-pnpm-guide.md",
+      "hash": "0xfde74b7637a5ce13"
+    },
+    {
+      "path": "doc/en/guides/install-guide/install-vscode-guide.md",
       "hash": "0x06855fb60670890e"
     },
     {
-      "path": "doc/guides/readme-dna-guide.md",
-      "hash": "0xcdaf677256e13765"
+      "path": "doc/en/guides/readme-dna-guide.md",
+      "hash": "0xcac880e617afe9d1"
     },
     {
-      "path": "doc/guides/readme-guide.md",
-      "hash": "0xace34e342bd4b054"
+      "path": "doc/en/guides/readme-guide.md",
+      "hash": "0xf4b61f2361d21064"
     },
     {
-      "path": "doc/guides/setup-github-guide.md",
+      "path": "doc/en/guides/setup-github-guide.md",
       "hash": "0x836d4ca942a58b9c"
     },
     {
-      "path": "doc/guides/test-guide-dart.md",
+      "path": "doc/en/guides/test-guide-dart.md",
       "hash": "0xd9d8c4939029065d"
     },
     {
-      "path": "doc/guides/test-guide-typescript.md",
+      "path": "doc/en/guides/test-guide-typescript.md",
       "hash": "0x3b6fa347faeefd54"
     },
     {
-      "path": "doc/guides/test-guide.md",
+      "path": "doc/en/guides/test-guide.md",
       "hash": "0x89b778267e35ad67"
     },
     {
-      "path": "doc/guides/translate-guide.md",
-      "hash": "0x6b1c0c15d36790c9"
+      "path": "doc/en/guides/translate-guide.md",
+      "hash": "0x0480cc91d7415dca"
     },
     {
-      "path": "doc/guides/vscode-guide.md",
+      "path": "doc/en/guides/vscode-guide.md",
       "hash": "0x93b9344290ecc83b"
     },
     {
-      "path": "doc/templates/blog-template-de.md",
-      "hash": "0xcf9a1c7dd9338ed7"
-    },
-    {
-      "path": "doc/templates/blog-template.md",
+      "path": "doc/en/templates/blog-template.md",
       "hash": "0xd188789df19cc2bc"
     },
     {
-      "path": "doc/templates/index-template.jsonc",
+      "path": "doc/en/templates/index-template.jsonc",
       "hash": "0x2c49675f20eaaae9"
     },
     {
-      "path": "doc/templates/readme-dna-template.md",
-      "hash": "0x364772c5c433cce2"
+      "path": "doc/en/templates/readme-dna-template.md",
+      "hash": "0xe9c839a879321527"
     },
     {
-      "path": "doc/templates/readme-template.md",
-      "hash": "0x9f40ada543da1d2a"
+      "path": "doc/en/templates/readme-template.md",
+      "hash": "0xbd85ddcb72e89a4f"
+    },
+    {
+      "path": "doc/fa/guides/architecture-guide.md",
+      "hash": "0x15ab5baca2f1affb"
+    },
+    {
+      "path": "doc/fa/guides/blog-guide.md",
+      "hash": "0x4d80a1a52093b973"
+    },
+    {
+      "path": "doc/fa/guides/code-guide-dart.md",
+      "hash": "0x24181afbd2535d97"
+    },
+    {
+      "path": "doc/fa/guides/code-guide-typescript.md",
+      "hash": "0x9ae9e3e000b9bc54"
+    },
+    {
+      "path": "doc/fa/guides/code-guide.md",
+      "hash": "0x6068ef121fc30e6f"
+    },
+    {
+      "path": "doc/fa/guides/develop-guide.md",
+      "hash": "0x600bbaf4e1a72e51"
+    },
+    {
+      "path": "doc/fa/guides/develop-without-ai-guide.md",
+      "hash": "0x3b8586a464d254ef"
+    },
+    {
+      "path": "doc/fa/guides/dna-guides-guide.md",
+      "hash": "0xad7ab9ac501807ac"
+    },
+    {
+      "path": "doc/fa/guides/doc-guide.md",
+      "hash": "0x059f7551df1fb40a"
+    },
+    {
+      "path": "doc/fa/guides/for-ai/ai-dev-guide.md",
+      "hash": "0xb84b7c18eaf85faf"
+    },
+    {
+      "path": "doc/fa/guides/for-ai/ai-review-guide.md",
+      "hash": "0x8487e5b35872dd8b"
+    },
+    {
+      "path": "doc/fa/guides/for-ai/review-heavy-guide.md",
+      "hash": "0x5ad53171052bbc36"
+    },
+    {
+      "path": "doc/fa/guides/index-guide.md",
+      "hash": "0xd62077625c700ea6"
+    },
+    {
+      "path": "doc/fa/guides/install-guide.md",
+      "hash": "0x11f8dbdcd1dd117c"
+    },
+    {
+      "path": "doc/fa/guides/install-guide/install-azure-cli-guide.md",
+      "hash": "0x00ee1e0cacb013fa"
+    },
+    {
+      "path": "doc/fa/guides/install-guide/install-azure-npm-feed-guide.md",
+      "hash": "0x54243a027b746fff"
+    },
+    {
+      "path": "doc/fa/guides/install-guide/install-brew-on-mac-guide.md",
+      "hash": "0xf40cc930115ecbaa"
+    },
+    {
+      "path": "doc/fa/guides/install-guide/install-flutter-guide.md",
+      "hash": "0x63d5d4bba2f33d34"
+    },
+    {
+      "path": "doc/fa/guides/install-guide/install-gg-guide.md",
+      "hash": "0x9c89a34709d58e4d"
+    },
+    {
+      "path": "doc/fa/guides/install-guide/install-gg-workspace-guide.md",
+      "hash": "0x1f255ff68cd0921b"
+    },
+    {
+      "path": "doc/fa/guides/install-guide/install-github-cli-guide.md",
+      "hash": "0x855c3a990a3ce0c5"
+    },
+    {
+      "path": "doc/fa/guides/install-guide/install-node-mac-guide.md",
+      "hash": "0x1a96be7a2b9517bf"
+    },
+    {
+      "path": "doc/fa/guides/install-guide/install-node-win-guide.md",
+      "hash": "0x91535dcd961588c6"
+    },
+    {
+      "path": "doc/fa/guides/install-guide/install-pnpm-guide.md",
+      "hash": "0xde3422a55d882e81"
+    },
+    {
+      "path": "doc/fa/guides/install-guide/install-vscode-guide.md",
+      "hash": "0xb0966f275f88b3f6"
+    },
+    {
+      "path": "doc/fa/guides/readme-dna-guide.md",
+      "hash": "0xc3d067b88c6acf41"
+    },
+    {
+      "path": "doc/fa/guides/readme-guide.md",
+      "hash": "0xc277628c7798ed45"
+    },
+    {
+      "path": "doc/fa/guides/setup-github-guide.md",
+      "hash": "0xff87e8351853abc8"
+    },
+    {
+      "path": "doc/fa/guides/test-guide-dart.md",
+      "hash": "0xb3edfe34a7ccd1a5"
+    },
+    {
+      "path": "doc/fa/guides/test-guide-typescript.md",
+      "hash": "0xa534402e2e719465"
+    },
+    {
+      "path": "doc/fa/guides/test-guide.md",
+      "hash": "0xae7d8bb968d363d1"
+    },
+    {
+      "path": "doc/fa/guides/translate-guide.md",
+      "hash": "0x4703ca8cbdf51780"
+    },
+    {
+      "path": "doc/fa/guides/vscode-guide.md",
+      "hash": "0xfbc69741add3729d"
+    },
+    {
+      "path": "doc/fa/templates/blog-template.md",
+      "hash": "0x86ca3cbbfe6c91e1"
+    },
+    {
+      "path": "doc/fa/templates/readme-dna-template.md",
+      "hash": "0x1f6b25ca4bc5b7a8"
+    },
+    {
+      "path": "doc/fa/templates/readme-template.md",
+      "hash": "0xeb6b84920dc2f6d8"
     },
     {
       "path": "scripts/check-readme.js",
-      "hash": "0x828bbb3bf063a7c3"
+      "hash": "0xbc56ec60c9d88ae1"
     },
     {
       "path": "scripts/setup-github-repo.js",
