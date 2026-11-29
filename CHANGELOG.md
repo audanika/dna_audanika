@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+### Added
+
+- Add an example
+
 ### Changed
 
 - Upgrade the SDK, the dependencies and the DNA
