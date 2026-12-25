@@ -12,7 +12,7 @@ found in the LICENSE file in the root of this package.
 
 <!-- اختیاری، فقط وقتی مخزن این workflow را دارد. -->
 
-[![CI](https://github.com/audanika-private/<dna_name>/actions/workflows/quick_check.yaml/badge.svg)](https://github.com/audanika-private/<dna_name>/actions/workflows/quick_check.yaml)
+[![CI](https://github.com/audanika/<dna_name>/actions/workflows/quick_check.yaml/badge.svg)](https://github.com/audanika/<dna_name>/actions/workflows/quick_check.yaml)
 
 <یک جمله: مخزن با افزودن این لایه چه به دست می‌آورد. همان متن `description`
 در `pubspec.yaml` یا `package.json`.>
