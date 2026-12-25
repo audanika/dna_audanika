@@ -36,8 +36,6 @@
     },
 
     // "<repo-b>": "why / API"
-    "usedBy": {
-      "dna_audanika_private": "derives the DNA of the private audanika repos from it"
-    }
+    "usedBy": {}
   }
 }
