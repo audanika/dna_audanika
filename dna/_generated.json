@@ -5,7 +5,7 @@
       "name": "base",
       "package": "helix",
       "ecosystem": null,
-      "resolvedVersion": "1.18.0",
+      "resolvedVersion": "1.19.0",
       "via": null,
       "hash": "0x6883da335b415f9d"
     },
@@ -95,7 +95,7 @@
       "ecosystem": null,
       "resolvedVersion": null,
       "via": null,
-      "hash": "0x6fd1011d913f0969"
+      "hash": "0x59bafb42c62bdc59"
     }
   ],
   "claude": {
@@ -103,7 +103,7 @@
     "claudeMdFromDna": true,
     "blockHash": "0x24c24315d2f20621"
   },
-  "baseVersion": "1.18.0",
+  "baseVersion": "1.19.0",
   "baseHash": "0x6883da335b415f9d",
   "configHash": "0x9fb9124a142551dd",
   "gitignoreHash": "0x365f1edc2a8bdf98",
@@ -354,11 +354,11 @@
     },
     {
       "path": "doc/de/templates/readme-dna-template.md",
-      "hash": "0xe04ba93f839d9b62"
+      "hash": "0x229a14b256c66825"
     },
     {
       "path": "doc/de/templates/readme-template.md",
-      "hash": "0xba10a702a0b1c35a"
+      "hash": "0xa7372a52a324ccb8"
     },
     {
       "path": "doc/en/guides/architecture-guide.md",
@@ -502,11 +502,11 @@
     },
     {
       "path": "doc/en/templates/readme-dna-template.md",
-      "hash": "0xe9c839a879321527"
+      "hash": "0x2f99d412705bc969"
     },
     {
       "path": "doc/en/templates/readme-template.md",
-      "hash": "0xbd85ddcb72e89a4f"
+      "hash": "0xd13ac40a098816af"
     },
     {
       "path": "doc/fa/guides/architecture-guide.md",
@@ -646,11 +646,11 @@
     },
     {
       "path": "doc/fa/templates/readme-dna-template.md",
-      "hash": "0x1f6b25ca4bc5b7a8"
+      "hash": "0x938819508f2b1c2f"
     },
     {
       "path": "doc/fa/templates/readme-template.md",
-      "hash": "0xeb6b84920dc2f6d8"
+      "hash": "0x6651c33b86c57043"
     },
     {
       "path": "scripts/check-readme.js",
