@@ -12,7 +12,7 @@ found in the LICENSE file in the root of this package.
 
 <!-- Optional, nur wenn das Repo den Workflow hat. -->
 
-[![CI](https://github.com/audanika-private/<dna_name>/actions/workflows/quick_check.yaml/badge.svg)](https://github.com/audanika-private/<dna_name>/actions/workflows/quick_check.yaml)
+[![CI](https://github.com/audanika/<dna_name>/actions/workflows/quick_check.yaml/badge.svg)](https://github.com/audanika/<dna_name>/actions/workflows/quick_check.yaml)
 
 <Ein Satz: was ein Repo durch diese Schicht erhält. Derselbe Text wie die
 `description` in `pubspec.yaml` oder `package.json`.>

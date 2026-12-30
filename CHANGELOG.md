@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 0.1.1 - 2026-12-30
 
 ### Added
 
@@ -9,6 +9,7 @@
 ### Changed
 
 - Upgrade the SDK, the dependencies and the DNA
+- Set the GitHub organization to audanika
 
 ## 0.1.0 - 2026-10-27
 

@@ -22,24 +22,25 @@ settings, the clean code and test conventions, and the gg workflow.
 | [dna_gg](https://github.com/ggdna/dna_gg)                 | the gg workflow, and the scripts it calls                |
 
 Beyond composing the layers above it carries one file of its own,
-`dna/LICENSE`: audanika repos are private and all share the same
-proprietary license, so the layer ships it instead of every repo keeping
-its own copy. The engine refuses to finish without a LICENSE.
+`dna/LICENSE`, the MIT license: the layer ships it instead of every repo
+keeping its own copy. The engine refuses to finish without a LICENSE.
 
 ## Variables
 
 - `dnaCopyrightHolder` — the name in the license header of every file,
-  set to `Dr. Gabriel Gatzsche. All Rights Reserved.` here, so a header
-  reads `Copyright (c) Dr. Gabriel Gatzsche. All Rights Reserved.`
+  set to `Audanika. All Rights Reserved.` here, so a header reads
+  `Copyright (c) Audanika. All Rights Reserved.`
+- `dnaGitOrg` and `dnaGitOrgUrl` — the GitHub organization the badges of
+  the READMEs point to, set to `audanika` here. A repo of another
+  organization overrides both in its own `dna/_vars.json`
 
 ## Usage
 
-audanika packages are private and are never published, so this layer is
-consumed straight from git. Declare it as a dev-dependency and initialize
-once:
+The layer is published on pub.dev. Declare it as a dev-dependency and
+initialize once:
 
 ```bash
-gg dna add git@github.com:audanika-private/dna_audanika.git
+gg dna add dna_audanika
 gg dna init
 ```
 

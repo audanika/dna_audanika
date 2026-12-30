@@ -12,7 +12,7 @@ found in the LICENSE file in the root of this package.
 
 <!-- نشان‌های مرتبط را نگه دارید، حداکثر پنج تا. -->
 
-[![CI](https://github.com/audanika-private/<package>/actions/workflows/quick_check.yaml/badge.svg)](https://github.com/audanika-private/<package>/actions/workflows/quick_check.yaml)
+[![CI](https://github.com/audanika/<package>/actions/workflows/quick_check.yaml/badge.svg)](https://github.com/audanika/<package>/actions/workflows/quick_check.yaml)
 [![pub package](https://img.shields.io/pub/v/<package>.svg)](https://pub.dev/packages/<package>)
 [![npm](https://img.shields.io/npm/v/<package>.svg)](https://www.npmjs.com/package/<package>)
 
